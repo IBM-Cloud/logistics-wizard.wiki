@@ -1,6 +1,6 @@
-**Ideas**
+## Ideas
 
-***Blogs***
+### Blogs
 - How to secure your application -> particularly when connecting to on-premises applications
 - how to perform CI in a multi-service solution
 - dynamic service discovery in the real world
@@ -10,7 +10,7 @@
 - connecting to on-premises data and applications, brokering app best practices
 
 
-**Things to Remember**
+## Things to Remember
 - cater towards the six experiences
     - Discover, Learn, Try, Buy...
 - interlink successive content
