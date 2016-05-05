@@ -1,4 +1,4 @@
-The labeling system is used for issue organization, scoping, and visual detail. This page documents the different types of labels and what they mean.
+The labeling system is used for issue organization, scoping, and to provide visual context. Each Logistics Wizard service repository must use these labels to tag their issues. For simplifying the process of recreating the labels for a new service, I suggest using [@jvandemo](https://github.com/jvandemo)'s [GitHub Label CLI Tool](https://github.com/jvandemo/copy-github-labels-cli).
 
 ### Work
 **Category**: The type of work that must be performed to address the issue. These issues are only meant for task scoped issues.  
