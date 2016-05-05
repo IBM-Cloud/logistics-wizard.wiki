@@ -1,4 +1,4 @@
-The tagging system is used for issue organization, scoping, and visual detail. This page documents the different types of tags and what they mean.
+The labeling system is used for issue organization, scoping, and visual detail. This page documents the different types of labels and what they mean.
 
 ### Work
 **Category**: The type of work that must be performed to address the issue. These issues are only meant for task scoped issues.  
@@ -10,7 +10,7 @@ The tagging system is used for issue organization, scoping, and visual detail. T
 - *content* - supporting content for the app or our development story (blog post, slide deck, etc)
 
 ### Component
-**Category**: The service component(s) related to the issue. These tags can be used for issues of any scope and are encouraged to be included on user story creation.  
+**Category**: The service component(s) related to the issue. These labels can be used for issues of any scope and are encouraged to be included on user story creation.  
 **Color**: Green
 - *web-ui-service* - node.js client which serves the web app
 - *controller-service* - python app that handles and routes most service requests
