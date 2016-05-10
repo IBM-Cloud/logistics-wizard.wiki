@@ -10,4 +10,4 @@
 * [Analytics](./Analytics)
 
 **Services**  
-* [Core REST API](./Logistics-Wizard)
+* [Controller API](./Logistics-Wizard)
