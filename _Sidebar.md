@@ -11,3 +11,4 @@
 
 **[Services](./Services)**  
 * [Controller API](./Logistics-Wizard)
+* [Recommendation Service](./Logistics-Wizard---Recommendation-Service)
