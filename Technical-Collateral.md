@@ -23,10 +23,9 @@
 - Notifying users in real-time when data on active UI is changed or added
 
     **Weather Service**
-    > This is the extremely useful use case of the cloud based weather data that could impact and disrupt logistics and retail business' supply chain. The areas include automation of weather driven orders, and rerouting of the logistic routs to avoid delays.
->     In addition to typical Weather Cloud Services the social media could be monitored to further improve retail order and shipment decisions.
-
->     The service discovery would be leveraged to mitigate any shortage of the required cloud services in data or availability, as well as potentially to further extend the capabilities/functionality of the services.
+> This is the extremely useful _use case of the cloud based weather data_ that could impact and disrupt logistics and retail business' supply chain. The areas include automation of weather driven orders, and rerouting of the logistic routs to avoid delays.
+> In addition to typical Weather Cloud Services the _social media_ could be monitored to further improve retail order and shipment decisions.
+> The _service discovery_ would be leveraged to mitigate any shortage of the required cloud services in data or availability, as well as potentially to further extend the capabilities/functionality of the services.
 
 ### Visual Artifacts 
 
