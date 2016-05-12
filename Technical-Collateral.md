@@ -22,7 +22,8 @@
   - generating yaml from Loopback models
 - Notifying users in real-time when data on active UI is changed or added
 
-    **Weather Service**
+> **Weather Service**
+
 > This is the extremely useful _use case of the cloud based weather data_ that could impact and disrupt logistics and retail business' supply chain. The areas include automation of weather driven orders, and rerouting of the logistic routs to avoid delays.
 
 > In addition to typical Weather Cloud Services the _social media_ could be monitored to further improve retail order and shipment decisions.
@@ -36,6 +37,7 @@
 - Infographic on cognitive supply chain and estimated $$$ impact
 - infographics that shows impact of the weather on generating orders and changing logistics routs, and one that shows fallback strategy that if one service is not working how the weather analytics could leverage other services
 - Video like this that explains the value of our app
+
 	- i.e. [Watson Natural Language Classifier](https://www.youtube.com/watch?v=h1ZiUIvYdD8)
 
         - Video like this that explains the value of our app - alike (https://www.youtube.com/watch?v=6VMVzVYibyQ)
