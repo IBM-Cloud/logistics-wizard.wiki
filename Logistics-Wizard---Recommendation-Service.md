@@ -6,9 +6,9 @@ This service acts as the "brain" of the logistics wizard. It serves as an backen
 
 ### Tech Showcase
 
-Cognitive Capability: Recommendation Service is able to understand different structured/unstructured data in different domain (weather data or user generated data) from different data source. The service is able to get insights from these data and provide recommendation but understandable to human and program
+**Cognitive Capability:** Recommendation Service is able to understand different structured/unstructured data in different domain (weather data or user generated data) from different data source. The service is able to get insights from these data and provide recommendation but understandable to human and program
 
-Big Data Capability: The upstreaming service - Weather Service API,Social Media API and ERP API will provide tons of data to Recommendation Service. The Recommendation Service shall be capable of handling these amount of structured/unstructured data real-time
+**Big Data Capability:** The upstreaming service - Weather Service API,Social Media API and ERP API will provide tons of data to Recommendation Service. The Recommendation Service shall be capable of handling these amount of structured/unstructured data real-time
 
 
  
