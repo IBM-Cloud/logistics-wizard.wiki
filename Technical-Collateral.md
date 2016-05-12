@@ -8,7 +8,13 @@
     - also user authorization? or separate post?
 - proper caching of big data
 - connecting to on-premises data and applications, brokering app best practices
-
+- Deploying and configuring the Secure Gateway
+- Using Loopback to define and implement REST API
+  - recap the high-level steps
+  - tips on hiding methods (and helper.js)
+  - seeding database with data
+  - unit testing
+  - generating yaml from Loopback models
 
 ## Things to Remember
 - cater towards the six experiences
