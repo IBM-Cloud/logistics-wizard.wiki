@@ -11,4 +11,5 @@
 
 **[Services](./Services)**  
 * [Controller API](./Logistics-Wizard)
+* [ERP API](./Logistics-Wizard---ERP-Service)
 * [Recommendation Service](./Logistics-Wizard---Recommendation-Service)
