@@ -1,0 +1,10 @@
+**Digital Agency Request**
+
+_Alike Ben I believe it is too early in the process to send Digital Agency firm items to deliver_, the following are my suggestions:
+
+- Logo for the weather analysis microservice
+- infographics that shows impact of the weather on generating orders and changing logistics routs, and one that shows fallback strategy that if one service is not working how the weather analytics could leverage other services
+- Video like this that explains the value of our app - alike (https://www.youtube.com/watch?v=6VMVzVYibyQ)
+- Introductions we can put at the beginning of our how-to videos, similar to what we already have for generic Bluemix intros
+
+More will come as the app develops further...
