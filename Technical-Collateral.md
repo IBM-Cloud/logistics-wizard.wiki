@@ -15,6 +15,7 @@
   - seeding database with data
   - unit testing
   - generating yaml from Loopback models
+- Registration and heartbeat for Service Discovery from nodejs app
 
 ## Things to Remember
 - cater towards the six experiences
