@@ -20,7 +20,7 @@
   - generating yaml from Loopback models
 - Notifying users in real-time when data on active UI is changed or added
 
-## Visual Artifacts 
+### Visual Artifacts 
 
 - Logo for app
 - Architecture diagram
