@@ -1,6 +1,8 @@
 ## Ideas
 
 ### Blogs
+- Introduction: Set the context of the solution and lay out solution strategy
+	- explain ERP system and its value
 - How to secure your application -> particularly when connecting to on-premises applications
 	- Ensuring users are authenticated
 	- All requests are checked for authorization
