@@ -1,6 +1,6 @@
 **Weather Service**
 
-Extremely useful use case of the cloud based weather data that could impact and disrupt logistics and retail business' supply chain. The areas include automation of weather driven orders, and rerouting of the logistic routs to avoid delays.
+This is the extremely useful use case of the cloud based weather data that could impact and disrupt logistics and retail business' supply chain. The areas include automation of weather driven orders, and rerouting of the logistic routs to avoid delays.
 
 In addition to typical Weather Cloud Services the social media could be monitored to further improve retail order and shipment decisions.
 
