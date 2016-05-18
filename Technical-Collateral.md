@@ -2,7 +2,7 @@
 
 ### Content Strategy
 
-| Asset | Type | Sprint | UI | Controller | ERP | Recommendations | Weather |
+| Asset | Type | Sprint | UI | Controller | ERP | Recom. | Weather |
 |-------|:----:|:------:|:--:|:----------:|:---:|:---------------:|:-------:|
 |Introduction to the project|Blog|1|X|X|X|X|X|
 |Securing a cloud application using on-premises data|Blog|1|X|X|X| | |
