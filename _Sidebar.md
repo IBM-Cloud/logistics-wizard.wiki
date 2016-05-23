@@ -9,6 +9,7 @@
 * [Technical Collateral](./Technical-Collateral)
 * [Analytics](./Analytics)
 
+**[Data Models](./Data-Models)**  
 **[Services](./Services)**  
 * [Controller API](./Logistics-Wizard)
 * [ERP API](./Logistics-Wizard-ERP-Service)
