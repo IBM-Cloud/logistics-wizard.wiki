@@ -9,9 +9,12 @@
 * [Technical Collateral](./Technical-Collateral)
 * [Analytics](./Analytics)
 
-**[Data Models](./Data-Models)**  
 **[Services](./Services)**  
 * [Controller API](./Logistics-Wizard)
 * [ERP API](./Logistics-Wizard-ERP-Service)
 * [Recommendation Service](./Logistics-Wizard-Recommendation-Service)
 * [Weather Analytics](./Logistics-Wizard-Weather-Analytics)
+
+**Demo**  
+* [Demo Sessions](./Demo-Sessions)
+* [Data Models](./Data-Models)
