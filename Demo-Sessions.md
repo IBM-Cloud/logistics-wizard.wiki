@@ -3,8 +3,8 @@
 2. User decides to create a new demo session
 	- At this point, a new set of ERP objects specific to this session are generated
 3. The next page asks users whether they want to log in as a supply chain manager or a retail store manager persona
-	- [Supply Chain Manager](../Personas#supply-chain-manager) - Brings the user to the admin view where they can see shipments, distribution centers, and all other objects in the ERP system. Only one of these people can exist per demo session.
-	- [Retail Store Manager](../Personas#retail-store-manager) - A user can select a specific retail location for which to play the role of store manager. The user is then brought to a view where they can view all the ERP objects relevant to their retail location. Multiple retail managers can exist per demo session.
+	- [Supply Chain Manager](./Personas#supply-chain-manager) - Brings the user to the admin view where they can see shipments, distribution centers, and all other objects in the ERP system. Only one of these people can exist per demo session.
+	- [Retail Store Manager](./Personas#retail-store-manager) - A user can select a specific retail location for which to play the role of store manager. The user is then brought to a view where they can view all the ERP objects relevant to their retail location. Multiple retail managers can exist per demo session.
 
 ### Session Continuation
 1. User goes to the Logistics Wizard splash page (e.g. `logistics-wizard.mybluemix.net`)
