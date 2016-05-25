@@ -2,9 +2,9 @@
 
 **Who:** Chris Jenkins, Supply Chain Manager for LargeCorp
 
-**About:** 46 year-old male who has worked in the retail industry since high school. Worked his way up from the entry level retail store jobs to now overseeing supply management for his entire company. One the path to his current role, he worked as a store manager, corporate account buyer and quality control manager.
+**About:** 46 year-old male who has worked in the retail industry since high school. Worked his way up from the entry level retail store jobs to now overseeing supply management for his entire company. On the path to his current role, he worked as a store manager, corporate account buyer and quality control manager.
 
-Chris largely bases his ordering and shipments on historical data from previous years sales. Unexpected events, like a hurricane, can really throw a wrench in the gears.
+Chris largely bases his ordering and shipments on historical data from previous years sales. Unexpected events, like a hurricane affecting a region of his stores, can really throw a wrench in the gears and hurt customer relations. He has too much to worry about day-to-day to try and keep up with unexpected events.
 
 **Concerns:** Chris is held accountable ultimately for his ability to 1) provide the right kind inventory, 2) in the proper amount and 3) at the right delivery rate for each store. The different geographic regions LargeCorp serves have different inventory needs and within individual regions, variability can be high since each store may cater to different demographics. Anything that makes the above three tasks easier and give him an edge of competition are huge concerns of his.
 
