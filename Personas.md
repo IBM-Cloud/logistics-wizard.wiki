@@ -27,7 +27,7 @@ Chris is also concerned about the lead time necessary to order from vendors, as 
 | Distribution Centers | - Retrieve product information (type, vendor, cost, amount, etc.) for each distribution center and overall company aggregate|
 |       Retailers      | - Retrieve inventory information (product type, vendor, cost, age, amount, etc.) for each retail store, region and overall company aggregate|
 |       Shipments      | - View shipments by variety of criteria, including what is including in each individual shipment (product, amount and value of shipment), source of shipment (regional distribution center), destination of each shipment (retail store), planned travel time and status (not started, en-route, completed, etc.)<br/> - Create, adjust and cancel a shipment|
-|       Vendors      | - View orders by vendor, which will include what is included type of items, quantity, cost and lead time. <br/> - View vendor rating based on their past performance|
+|       Vendors      | - View orders by vendor, which will include what is included type of items, quantity, cost and expected delivery date <br/> - View vendor rating based on their past performance <br/> - Lead time for ordering from each vendor (critical to which vendor is chosen on short notice)|
 
 ### Retail Store Manager
 
