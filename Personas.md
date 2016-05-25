@@ -8,9 +8,13 @@ Chris largely bases his ordering and shipments on historical data from previous 
 
 **Concerns:** Chris is held accountable ultimately for his ability to 1) provide the right kind inventory, 2) in the proper amount and 3) at the right delivery rate for each store. The different geographic regions LargeCorp serves have different inventory needs and within individual regions, variability can be high since each store may cater to different demographics. Anything that makes the above three tasks easier and give him an edge of competition are huge concerns of his.
 
-Chris has a massive amount of information to digest and respond to each day, so analytic tools and data visualizations are critical to his ability to understand and respond to the data he receives.
-
 Chris is also concerned about the lead time necessary to order from vendors, as some products can have months of lead time before an order is fulfilled.
+
+**Desires:**
+
+- Chris has a massive amount of information to digest and respond to each day, so analytic tools and data visualizations are critical to his ability to understand and respond to the data he receives.
+
+- Alerts that bring important information to his attention, such as a late vendor shipment or weather storm warning, since he can't keep his eye on everything.
 
 **Communication:** Chris is responsible for all vendor/supplier relations, so store managers rely completely on him to ensure their product needs are met. In addition to being a conduit of communications between store managers and vendors, Chris also evaluates each shipment for quality and on-time delivery performance of vendor orders. Vendors are rated by these metrics and future orders are adjusted accordingly to better performing vendors than others via a rating system.
 
@@ -21,8 +25,9 @@ Chris is also concerned about the lead time necessary to order from vendors, as 
 |:--------------------:|-------------|
 | Products             | - For each individual product, retrieve overall company and regional distribution center stock level, amount of product incoming from vendors and item cost (per unit and overall).|
 | Distribution Centers | - Retrieve product information (type, vendor, cost, amount, etc.) for each distribution center and overall company aggregate|
-|       Retailers      | - Retrieve inventory information (product type, vendor, cost, amount, etc.) for each retail store, region and overall company aggregate|
+|       Retailers      | - Retrieve inventory information (product type, vendor, cost, age, amount, etc.) for each retail store, region and overall company aggregate|
 |       Shipments      | - View shipments by variety of criteria, including what is including in each individual shipment (product, amount and value of shipment), source of shipment (regional distribution center), destination of each shipment (retail store), planned travel time and status (not started, en-route, completed, etc.)<br/> - Create, adjust and cancel a shipment|
+|       Vendors      | - View orders by vendor, which will include what is included type of items, quantity, cost and lead time. <br/> - View vendor rating based on their past performance|
 
 ### Retail Store Manager
 
