@@ -21,7 +21,7 @@ Chris is also concerned about the lead time necessary to order from vendors, as 
 |:--------------------:|-------------|
 | Products             | - For each individual product, retrieve overall company and regional distribution center stock level, amount of product incoming from vendors and item cost (per unit and overall).|
 | Distribution Centers | - Retrieve product information (type, vendor, cost, amount, etc.) for each distribution center and overall company aggregate|
-|       Retailers      | - Retrieve retail store inventory information (product type, vendor, cost, amount, etc.) for each retail store, region and overall company aggregate|
+|       Retailers      | - Retrieve inventory information (product type, vendor, cost, amount, etc.) for each retail store, region and overall company aggregate|
 |       Shipments      | - View shipments by variety of criteria, including what is including in each individual shipment (product, amount and value of shipment), source of shipment (regional distribution center), destination of each shipment (retail store), planned travel time and status (not started, en-route, completed, etc.)<br/> - Create, adjust and cancel a shipment|
 
 ### Retail Store Manager
