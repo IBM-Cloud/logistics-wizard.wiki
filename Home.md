@@ -9,5 +9,5 @@ In this wiki you will find a detailed breakdown of the Logistics Wizard demo, in
 
 
 ### Additional Materials
-- [Public Box Files](https://ibm.box.com/s/45ok7x324odte1aktdbmrc25k7s7buit) - Meeting Notes, Playback Decks, and Completed Technical Collateral
-- [IBM Confidential Files](https://ibm.box.com/s/oa9x48q03fvpi6co0npdmazzfpdzui5q) - Meeting Notes, Playback Decks, and Completed Technical Collateral
+- [Public Box Files](https://ibm.box.com/s/45ok7x324odte1aktdbmrc25k7s7buit) - Completed Technical Collateral, Playback Decks, and Meeting Notes
+- [IBM Confidential Files](https://ibm.box.com/s/oa9x48q03fvpi6co0npdmazzfpdzui5q) - Demo Scripts, Pitch Decks, Mural.ly Designs, and Retrospective Notes
