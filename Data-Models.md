@@ -77,7 +77,7 @@
    */
   class Retailer {
     Address location;
-    Contact manager;
+    User manager;
   }
   /**
    */
@@ -85,6 +85,10 @@
     Product product;
     DistributionCenter dc;
     int quantity;
+  }
+  /**
+   */
+  class User {
   }
 )
 
@@ -118,15 +122,15 @@
 )
 
 ### Object Ownership
-Each demo session will manage it's own set of ERP objects so that we enable multiple people to run the live demo at the same time. This creates the need to distinguish between objects that will be shared vs. objects that will be unique per session. These sessions may involve several users, so the unique objects are not owned by a specific user. Instead, they correspond to a particular session.
+Each demo session will manage it's own set of ERP objects so that we enable multiple people to run the live demo at the same time. This creates the need to distinguish between objects that will be shared across sessions vs. objects that will be unique per demo session. These sessions may involve several users, so the unique objects are not owned by a specific user. Instead, they correspond to a particular session.
 
 #### Unique
 * Shipments
 * LineItems
 * Inventory
+* Retailers
 
 #### Shared
-* Retailers
 * Distribution Centers
 * Addresses
 * Contacts
