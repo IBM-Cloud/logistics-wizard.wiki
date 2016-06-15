@@ -17,7 +17,6 @@
 1. Client sends `POST /demos/{guid}/login` API request to the Controller with demo guid and user ID
 2. Controller takes the data and uses it to make a `POST /Demos/{guid}/loginAs` API request to the ERP service
 3. ERP service authenticates the user and generates a Loopback API token
-4. ERP service returns the Loopback token to the Controller
-5. Controller retrieves the User data associated with the logged in user ID
-6. This data is received by the Controller and used to generate a JSON Web Token (JWT)
-7. Controller returns the JWT token to the Client
+4. ERP service returns the Loopback token an the associated ERPUser object to the Controller
+5. This data is received by the Controller and used to generate a JSON Web Token (JWT)
+6. Controller returns the JWT token to the Client
