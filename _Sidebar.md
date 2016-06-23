@@ -12,6 +12,7 @@
 **[Services](./Services)**  
 * [Controller API](./Logistics-Wizard)
 * [ERP API](./Logistics-Wizard-ERP-Service)
+  * [Odoo](./Run-Odoo-in-Bluemix)
 * [Recommendation Service](./Logistics-Wizard-Recommendation-Service)
 * [Weather Analytics](./Logistics-Wizard-Weather-Analytics)
 
