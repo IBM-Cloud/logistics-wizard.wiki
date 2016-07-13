@@ -51,7 +51,7 @@
   /**
    */
   enum ShipmentStatus {
-    NEW, ACCEPTED, IN_TRANSIT, SHIPPED
+    NEW, APPROVED, IN_TRANSIT, DELIVERED
   }
   /**
    */
@@ -64,8 +64,12 @@
   }
   /**
    */
-  class DistributionCenter {
-    Address location;
+  class Location {
+    Address address;
+  }
+  /**
+   */
+  class DistributionCenter extends Location {
     Contact manager;
   }
   /**
@@ -75,15 +79,14 @@
   }
   /**
    */
-  class Retailer {
-    Address location;
+  class Retailer extends Location {
     User manager;
   }
   /**
    */
   class Inventory {
     Product product;
-    DistributionCenter dc;
+    Location dc;
     int quantity;
   }
   /**
