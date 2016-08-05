@@ -1,6 +1,6 @@
 ### Supply Chain Manager
 
-**Who:** Chris Jenkins, Supply Chain Manager for LargeCorp
+**Who:** Chris Jenkins, [Supply Chain Manager](https://www.youtube.com/watch?v=Mi1QBxVjZAw) for LargeCorp
 
 **About:** 46 year-old male who has worked in the retail industry since high school. Worked his way up from the entry level retail store jobs to now overseeing supply management for his entire company. On the path to his current role, he worked as a store manager, corporate account buyer and quality control manager.
 
