@@ -1,6 +1,6 @@
 ## Deployment
 
-When we decide to cut a release, we first make sure that the `dev` branch is in a stable state. From there, we merge the changes made in `dev` to the `master` branch. This process is the same as merging feature branches back into the `dev` branch just as in the [development phase](./Develop).
+When we decide to cut a release, we first make sure that the `dev` branch is in a stable state. From there, we merge the changes made in `dev` to the `master` branch. This process is the same as merging feature branches back into the `dev` branch just as in the [development phase](./Develop). However, be careful not to perform a [squash and merge](https://help.github.com/articles/about-pull-request-merge-squashing/), as this will result in different commit histories and will throw your branches completely out of sync.
 
 When changes in `master` occur, they are automatically picked up by our [DevOps Toolchain](https://www.ibm.com/devops/method/toolchains/toolchains_getting_started). This particular toolchain is a copy of the [Logistics Wizard Toolchain template](https://github.com/ibm-bluemix/logistics-wizard-toolchain).
 
