@@ -18,6 +18,8 @@ If all tests pass, the issue can finally be moved to 'Pending Review'. Another d
 
 **Note**: As the controller service depends on the other modules, we must use local instances of the other apps to run isolated unit tests. To do this we leverage [submodules in git](https://git-scm.com/book/en/v2/Git-Tools-Submodules) so we can maintain a reference to a consistent version of the dependent ap during development and testing.
 
+[Next Step: Deploy](./Deploy)
+
 ### Tools
 
 - [GitHub](https://github.com/join)

@@ -10,6 +10,8 @@ With the help of a few bots, all this activity gets cross-posted into our #logis
 
 ![slack_notifications](https://raw.githubusercontent.com/IBM-Bluemix/logistics-wizard/master/.github/img/slack_notifications.png)
 
+[Next Step: Design](./Design)
+
 ### Tools
 
 - [GitHub](https://github.com/join)

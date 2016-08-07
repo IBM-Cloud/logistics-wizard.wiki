@@ -14,6 +14,8 @@ Once validated by the product owner, high-fidelity sketches are created to work 
 
 ![onboarding_hifi](https://raw.githubusercontent.com/IBM-Bluemix/logistics-wizard/master/.github/img/onboarding_hifi.png)
 
+[Next Step: Develop](./Develop)
+
 ### Tools
 
 - [Post-Its](http://www.post-it.com/3M/en_US/post-it/)
