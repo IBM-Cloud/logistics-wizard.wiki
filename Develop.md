@@ -27,5 +27,5 @@ If all tests pass, the issue can finally be moved to 'Pending Review'. Another d
 - [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)
 - Text Editors
   - [PyCharm](https://www.jetbrains.com/pycharm/download/)
-  - [SublimetText](https://www.sublimetext.com/3)
+  - [SublimeText](https://www.sublimetext.com/3)
   - [Visual Studio Code](https://code.visualstudio.com/download)

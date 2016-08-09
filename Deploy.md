@@ -20,6 +20,7 @@ And just like that, we have our solutions running in production!
 
 ### Tools
 
+- [Bluemix](http://ibm.biz/logistics-wizard-signup)
 - [GitHub](https://github.com/join)
 - [Travis CI](https://travis-ci.com/)
 - [Coveralls](https://coveralls.io/)
