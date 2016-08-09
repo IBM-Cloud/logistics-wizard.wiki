@@ -2,6 +2,8 @@
 
 When we decide to cut a release, we first make sure that the `dev` branch is in a stable state. From there, we merge the changes made in `dev` to the `master` branch. This process is the same as merging feature branches back into the `dev` branch just as in the [development phase](./Develop). However, be careful not to perform a [squash and merge](https://help.github.com/articles/about-pull-request-merge-squashing/), as this will result in different commit histories and will throw your branches completely out of sync.
 
+**Note**: After you merge with `master`, the `dev` branch will be one commit behind. Since your main branches should _always_ be even after cutting a release, the best thing to do here is to [rebase `dev` onto the latest version of `master`](https://github.com/edx/edx-platform/wiki/How-to-Rebase-a-Pull-Request) at some point before your next release.
+
 When changes in `master` occur, they are automatically picked up by our [DevOps Toolchain](https://www.ibm.com/devops/method/toolchains/toolchains_getting_started). This particular toolchain is a copy of the [Logistics Wizard Toolchain template](https://github.com/ibm-bluemix/logistics-wizard-toolchain).
 
 ![toolchain_pipeline](https://raw.githubusercontent.com/IBM-Bluemix/logistics-wizard/master/.github/img/toolchain_pipeline.png)
