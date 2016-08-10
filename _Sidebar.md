@@ -1,6 +1,6 @@
-**[Home](./)**
+## [Home](./)
 
-**Agile**
+## Agile
 
 * [Personas](./Personas)
 * [Epics](./Epics)
@@ -11,21 +11,22 @@
   * [Develop](./Develop)
   * [Deploy](./Deploy)
 
-**Strategy**
+## Strategy
 
 * [Scenarios](./Scenarios)
 * [Technical Collateral](./Technical-Collateral)
 * [Analytics](./Analytics)
 
-**[Services](./Services)**
+## [Services](./Services)
 
 * [Controller API](./Logistics-Wizard)
 * [ERP API](./Logistics-Wizard-ERP-Service)
-  * Odoo [Install](./Run-Odoo-in-Bluemix) & [Assessment](./Odoo-and-ERP-service)
+  * Odoo: [Install](./Run-Odoo-in-Bluemix) & [Assessment](./Odoo-and-ERP-service)
 * [Recommendation Service](./Logistics-Wizard-Recommendation-Service)
 * [Weather Analytics](./Logistics-Wizard-Weather-Analytics)
 
-**Demo**
+## Demo
 
 * [Demo Sessions](./Demo-Sessions)
 * [Data Models](./Data-Models)
+* [Scripts](./Scripts)
