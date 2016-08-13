@@ -1,20 +1,24 @@
 ## Content
 
 ### Blogs
-1. Introduction: Set the context of the solution and lay out solution strategy
-	- explain ERP system and its value
-	- creating experiences beyond the GUI provided by the ERP
-2. Using Loopback to define and implement REST API
-  - recap the high-level steps
-  - tips on hiding methods (and helper.js)
-  - seeding database with data
-  - unit testing
-  - generating yaml from Loopback models
-3. How to perform CI in a multi-service solution
-  - using the Toolchain to set up a delivery model
-  - customizing the toolchain for additional configurations
+1. Introduction: High-level overview of Logistics Wizard and solution strategy
+	- Explain ERP system and its value
+	- Creating experiences beyond the GUI provided by the ERP
+	- Leveraging new data sources to create a 
+	- Two-speed IT
+2. [Build a smarter supply chain with LoopBack](https://developer.ibm.com/bluemix/2016/07/11/building-smarter-supply-chain-developer-journey-loopback/) by [Frederic Lavigne](https://github.com/l2fprod)
+  - Using Loopback to define and implement REST APIs
+  - Tips on hiding methods (and [`helper.js`](https://github.com/IBM-Bluemix/logistics-wizard-erp/blob/master/common/models/helper.js))
+  - Unit testing
+3. [Master continuous integration and delivery with the IBM Devops Toolchain](https://developer.ibm.com/bluemix/2016/08/09/master-continuous-integration-delivery-ibm-devops-toolchain/) by [Jake Peyser](https://github.com/jakepeyser)
+  - Work simultaneously on different features through dev-based branching
+  - Detect issues early because continuous integration tests changes at each commit
+  - Automate dev builds and deployments for visual QA
+  - Complete full unit and code coverage tests before code reaches production using the Open Toolchain
+  - Automate deployment to production for continuous delivery
 4. Dynamic service discovery for loosely-coupled microservices
-	- Registration and heartbeat for Service Discovery from nodejs app
+	- Registration and heartbeat for Service Discovery
+	- Service lookup strategy for a microservices architecture
 5. Building a scalable front end to your SoR with React
 6. How to secure your application -> particularly when connecting to on-premises applications
 	- Ensuring users are authenticated
@@ -22,12 +26,13 @@
 	- User authentication with existing user auth system on-premises
 7. Connecting to on-premises data and applications, brokering app best practices
 	- Deploying and configuring the Secure Gateway
-8. Using messaging to notify users in real-time when data on active UI is changed or added
+8. Using real-time messaging to update front end components
 
 ### Visual Artifacts 
 
-- Logo for app, and microservices (i.e. erp microservice)
-- Architecture diagram
+- Application logo
+- [Architecture diagram](https://ibm.box.com/s/x6yr5r08p0ew1povwf2wdtjgx7i6v2uh)
+- [Landing page intro video](https://vimeo.com/166317685)
 - Infographic on cognitive supply chain and impact of new technology on this space
 - Video like these that explains the value of our app
 
