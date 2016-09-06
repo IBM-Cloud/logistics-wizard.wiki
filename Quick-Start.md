@@ -10,7 +10,7 @@ git clone https://github.com/IBM-Bluemix/logistics-wizard-webui.git
 
 ## Start the ERP service
 
-Run once to get all dependencies:
+Go the ```logistics-wizard-erp``` folder and run once to get all dependencies:
 ```
 npm install
 ```
@@ -26,7 +26,7 @@ It runs with an in-memory database. Refer to [these steps](https://github.com/IB
 
 ## Start the Controller service
 
-Run once to get all dependencies:
+Go the ```logistics-wizard``` folder and run once to get all dependencies:
 ```
 pip install virtualenv
 virtualenv venv
@@ -45,7 +45,7 @@ It talks to the ERP service API.
 
 ## Start the Web UI
 
-Run once to get all dependencies:
+Go the ```logistics-wizard-webui``` folder and run once to get all dependencies:
 ```
 npm install
 ```
