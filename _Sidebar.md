@@ -34,4 +34,4 @@
 * [Scripts](./Scripts)
 
 ### [FAQ](./FAQ)
-### [Quick Start)(./Quick-Start)
+### [Quick Start](./Quick-Start)
