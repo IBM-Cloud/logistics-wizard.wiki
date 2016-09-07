@@ -3,7 +3,7 @@ Assuming you have Node.JS, Python installed here is a quick start to get everyth
 ## Get the code
 
 ```
-git clone https://github.com/IBM-Bluemix/logistics-wizard.git
+git clone https://github.com/IBM-Bluemix/logistics-wizard-controller.git
 git clone https://github.com/IBM-Bluemix/logistics-wizard-erp.git
 git clone https://github.com/IBM-Bluemix/logistics-wizard-webui.git
 ```
@@ -26,7 +26,7 @@ It runs with an in-memory database. Refer to [these steps](https://github.com/IB
 
 ## Start the Controller service
 
-Go the ```logistics-wizard``` folder and run once to get all dependencies:
+Go the ```logistics-wizard-controller``` folder and run once to get all dependencies:
 ```
 pip install virtualenv
 virtualenv venv
