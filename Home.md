@@ -8,7 +8,7 @@ In this wiki you will find a detailed breakdown of the Logistics Wizard demo, in
 - Information about the demo and related data
 - Scripts to help IBMers run and explain the demo
 
-![Architecture Diagram](https://ibm.box.com/shared/static/lw2if5htihlbjtghoqo6jg8sgowivccz.png)
+![Architecture Diagram](https://ibm.box.com/s/lw2if5htihlbjtghoqo6jg8sgowivccz)
 
 ### Additional Materials
 - [Public Files](https://ibm.box.com/s/45ok7x324odte1aktdbmrc25k7s7buit) - Completed Technical Collateral, Playback Decks, and Meeting Notes
