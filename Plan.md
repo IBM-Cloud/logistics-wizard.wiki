@@ -10,6 +10,8 @@ With the help of a few bots, all this activity gets cross-posted into our #logis
 
 ![slack_notifications](https://raw.githubusercontent.com/IBM-Bluemix/logistics-wizard/master/.github/img/slack_notifications.png)
 
+Our development is organized around 2-week sprints. The sprints convert to Milestones in GitHub. All sub-projects use the same milestones, they are all sync'ed automatically. The ability to sync Milestones has been missing in ZenHub but [thanks to this project](https://github.com/Jimdo/github-sync-labels-milestones), a [configuration file](https://github.com/IBM-Bluemix/logistics-wizard/blob/master/repository-config.json) and a [Travis build](https://github.com/IBM-Bluemix/logistics-wizard/blob/master/repository-config.json), we can simply update the configuration file and have the milestones synchronized.
+
 [Next Step: Design](./Design)
 
 ### Tools
