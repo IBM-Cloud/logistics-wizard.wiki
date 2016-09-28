@@ -1,12 +1,11 @@
 ### Welcome to the logistics-wizard wiki!
 
-In this wiki you will find a detailed breakdown of the Logistics Wizard demo, including:
+This wiki contains a detailed breakdown of the Logistics Wizard demo architecture, including:
 
-- Scenarios and personas that support the demo use cases
+- Scenarios and personas
 - Our team's delivery strategy, process, and planned deliverables
-- The technical components that make up the demo and their business value
-- Information about the demo and related data
-- Scripts to help IBMers run and explain the demo
+- The technical components that make up the architecture and their business value
+- Scripts to help IBMers deploy and run various demos that make use of the demo architecture
 
 ![Architecture Diagram](https://ibm.box.com/shared/static/lw2if5htihlbjtghoqo6jg8sgowivccz.png)
 
