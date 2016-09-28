@@ -28,7 +28,6 @@
 ### Demo
 
 * [Demo Sessions](./Demo-Sessions)
-* [Testing](./Testing)
 * [Data Models](./Data-Models)
 * [Scripts](./Scripts)
 
