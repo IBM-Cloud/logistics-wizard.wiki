@@ -7,7 +7,7 @@ This wiki contains a detailed breakdown of the Logistics Wizard demo architectur
 - The technical components that make up the architecture and their business value
 - Scripts to help IBMers deploy and run various demos that make use of the demo architecture
 
-![Architecture Diagram](https://ibm.box.com/shared/static/lw2if5htihlbjtghoqo6jg8sgowivccz.png)
+![Architecture Diagram](https://ibm.box.com/s/c42g9ktn25ogpm5hcwqljite9vmz72w1)
 
 ### Additional Materials
 - [Public Files](https://ibm.box.com/s/45ok7x324odte1aktdbmrc25k7s7buit) - Completed Technical Collateral, Playback Decks, and Meeting Notes
