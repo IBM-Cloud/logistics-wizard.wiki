@@ -1,4 +1,4 @@
-Assuming you have Node.JS, Python installed here is a quick start to get everything running locally.
+Assuming you have Node.JS, Python installed here is a quick start to get all but the recommendation service running locally.
 
 ## Get the code
 
