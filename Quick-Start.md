@@ -38,6 +38,7 @@ Then run:
 ```
 python bin/start_web.py
 ```
+> If you deploy the OpenWhisk, use OPENWHISK_AUTH=<your_auth_key> python bin/start_web.py
 
 The Controller API available at http://0.0.0.0:5000/api/v1
 
