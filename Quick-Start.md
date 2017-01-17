@@ -95,3 +95,5 @@ set CONTROLLER_SERVICE=http://localhost:5000
 set PORT=8080
 npm start
 ```
+
+The Web UI is available at http://127.0.0.1:8080
