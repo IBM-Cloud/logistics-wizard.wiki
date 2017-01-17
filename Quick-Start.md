@@ -78,6 +78,8 @@ npm install
 npm start
 ```
 
+The ERP service API available at http://127.0.0.1:3000/api/v1
+
 ### Controller
 
 ```
@@ -86,6 +88,8 @@ set PYTHONPATH=.
 set ERP_SERVICE=http://localhost:3000
 python bin\start_web.py
 ```
+
+The Controller API available at http://127.0.0.1:5000/api/v1
 
 ### Web UI
 
