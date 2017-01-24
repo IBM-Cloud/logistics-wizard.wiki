@@ -1,7 +1,7 @@
-**[logistics-wizard](https://github.com/IBM-Bluemix/logistics-wizard)** - The repo you are currently in! This applications serves the web and is the front-facing service when working in the UI.
+* [logistics-wizard-erp](https://github.com/IBM-Bluemix/logistics-wizard-erp) - defines the API used by the Logistics Wizard to access data from an ERP system. It also provides a default implementation to be used as a simulator.
 
-**[logistics-wizard-erp](https://github.com/IBM-Bluemix/logistics-wizard-erp)** - The service defines a subset of a full ERP system data model and the API to access that system.
+* [logistics-wizard-webui](https://github.com/IBM-Bluemix/logistics-wizard-webui) - provides a dashboard to view ongoing shipments and alerts.
 
-**[logistics-wizard-recommendation](https://github.com/IBM-Bluemix/logistics-wizard-recommendation)** - This repo is responsible for analyzing data from the ERP service and other data services and in turn providing recommendations for users in the supply chain system.
+* [logistics-wizard-recommendation](https://github.com/IBM-Bluemix/logistics-wizard-recommendation) - makes shipment recommendations based on weather conditions.
 
-**[logistics-wizard-weatheranalytics](https://github.com/IBM-Bluemix/logistics-wizard-weatheranalytics)** - The service defines a weather analytics system and the API to access weather systems.
+* [logistics-wizard-controller](https://github.com/IBM-Bluemix/logistics-wizard-controller) - acts as the main controller for interaction between the system's services. It receives requests from the user interface and routes them to the ERP or the weather recommendation module.
