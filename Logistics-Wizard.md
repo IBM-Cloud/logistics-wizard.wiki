@@ -1,6 +1,6 @@
 ### Business Value
 
-This service acts as the front-facing API to the Logistics Wizard system of services. It serves the UI pages, as well as handles AJAX calls for data, either from the recommendations service or the ERP service.
+This service acts as the front-facing API to the Logistics Wizard system of services. It handles AJAX calls for data from the recommendations service or the ERP service.
 
 ### Tech Showcase
 
