@@ -3,9 +3,9 @@ Assuming you have Node.JS, Python installed here is a quick start to get all but
 ## Get the code
 
 ```
-git clone https://github.com/IBM-Bluemix/logistics-wizard-controller.git
-git clone https://github.com/IBM-Bluemix/logistics-wizard-erp.git
-git clone https://github.com/IBM-Bluemix/logistics-wizard-webui.git
+git clone https://github.com/IBM-Cloud/logistics-wizard-controller.git
+git clone https://github.com/IBM-Cloud/logistics-wizard-erp.git
+git clone https://github.com/IBM-Cloud/logistics-wizard-webui.git
 ```
 
 ## On macOS, Linux
@@ -24,7 +24,7 @@ npm start
 
 The ERP service API available at http://0.0.0.0:3000/api/v1
 
-It runs with an in-memory database. Refer to [these steps](https://github.com/IBM-Bluemix/logistics-wizard-erp/blob/master/README-BASIC.md#using-a-persistent-in-memory-database) to use a persistent store.
+It runs with an in-memory database. Refer to [these steps](https://github.com/IBM-Cloud/logistics-wizard-erp/blob/master/README-BASIC.md#using-a-persistent-in-memory-database) to use a persistent store.
 
 ### Start the Controller service
 

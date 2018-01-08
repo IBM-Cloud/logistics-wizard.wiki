@@ -4,7 +4,7 @@ This demo is composed of quite a few components and as such, it is likely that u
 
 ### The ERP simulator app is throwing a "too many connections" error on startup
 
-The free *turtle* plan of ElephantSQL allows at most 5 concurrent connections. The **max** parameter in [`server/datasources.local.json`](https://github.com/IBM-Bluemix/logistics-wizard-erp/blob/master/server/datasources.local.template.json) defines the number of connections that can be established to the database and is set to 3 to allow the 2 remaining connections to be used by the ElephantSQL dashboard where you can look at your database tables and content. Loopback uses a pool of connections and will create **max** connections in this pool.
+The free *turtle* plan of ElephantSQL allows at most 5 concurrent connections. The **max** parameter in [`server/datasources.local.json`](https://github.com/IBM-Cloud/logistics-wizard-erp/blob/master/server/datasources.local.template.json) defines the number of connections that can be established to the database and is set to 3 to allow the 2 remaining connections to be used by the ElephantSQL dashboard where you can look at your database tables and content. Loopback uses a pool of connections and will create **max** connections in this pool.
 
   ```
   {

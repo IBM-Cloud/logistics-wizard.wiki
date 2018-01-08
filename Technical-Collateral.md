@@ -8,7 +8,7 @@
 	- Two-speed IT
 1. [Build a smarter supply chain with LoopBack](https://developer.ibm.com/bluemix/2016/07/11/building-smarter-supply-chain-developer-journey-loopback/) by [Frederic Lavigne](https://github.com/l2fprod)
   - Using Loopback to define and implement REST APIs
-  - Tips on hiding methods (and [`helper.js`](https://github.com/IBM-Bluemix/logistics-wizard-erp/blob/master/common/models/helper.js))
+  - Tips on hiding methods (and [`helper.js`](https://github.com/IBM-Cloud/logistics-wizard-erp/blob/master/common/models/helper.js))
   - Unit testing
 1. [Master continuous integration and delivery with the IBM Devops Toolchain](https://developer.ibm.com/bluemix/2016/08/09/master-continuous-integration-delivery-ibm-devops-toolchain/) by [Jake Peyser](https://github.com/jakepeyser)
   - Work simultaneously on different features through dev-based branching

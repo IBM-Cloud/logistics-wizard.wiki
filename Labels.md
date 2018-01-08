@@ -1,6 +1,6 @@
 The labeling system is used for issue organization, scoping, and to provide visual context. Each Logistics Wizard service repository must use these labels to tag their issues. For simplifying the process of recreating the labels for a new service, I suggest using [@jvandemo](https://github.com/jvandemo)'s [GitHub Label CLI Tool](https://github.com/jvandemo/copy-github-labels-cli).
 
-![labels_styleguide](https://raw.githubusercontent.com/IBM-Bluemix/logistics-wizard/master/.github/img/labels_styleguide.png)
+![labels_styleguide](https://raw.githubusercontent.com/IBM-Cloud/logistics-wizard/master/.github/img/labels_styleguide.png)
 
 ### Work
 **Category**: The type of work that must be performed to address the issue. These issues are only meant for task scoped issues.  
@@ -31,7 +31,7 @@ The labeling system is used for issue organization, scoping, and to provide visu
 - *epic* - [hill](http://www.ibm.com/design/thinking/keys/hills/) that covers several user stories
 - *enhancement* - request for additional functionality, usually needing to be reshaped into a user story
 - *bug* - defect in the already delivered solution
-- *best-practice* - [developer advocacy demo standard](https://github.com/IBM-Bluemix/developer-advocacy-design-and-development-standards/issues?q=is%3Aissue+is%3Aopen+label%3A%22Advocacy+Design+%26+Development+Standard%22)
+- *best-practice* - [developer advocacy demo standard](https://github.com/IBM-Cloud/developer-advocacy-design-and-development-standards/issues?q=is%3Aissue+is%3Aopen+label%3A%22Advocacy+Design+%26+Development+Standard%22)
 
 ### Miscellaneous
 **Category**: Various tasks that help organization and provide additional context  
