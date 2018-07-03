@@ -30,5 +30,4 @@
 * [Data Models](./Data-Models)
 * [Scripts](./Scripts)
 
-### [FAQ](./FAQ)
 ### [Quick Start](./Quick-Start)
